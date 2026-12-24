@@ -1,5 +1,5 @@
 ---
-title: Velora — Speed Camera and Speed Corridor Alerts
+title: Radova — Speed Camera and Speed Corridor Alerts
 summary: A mobile app for Türkiye with crowdsourced speed camera reports and speed corridor tracking, running in the background alongside a navigation app.
 category: personal
 layers: [field, acquisition, integration, decision]

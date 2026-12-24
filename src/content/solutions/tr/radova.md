@@ -1,5 +1,5 @@
 ---
-title: Velora — Radar ve Hız Koridoru Uyarıları
+title: Radova — Radar ve Hız Koridoru Uyarıları
 summary: Türkiye için kitle kaynaklı radar bildirimleri ve hız koridoru takibi sunan, navigasyon uygulamasıyla birlikte arka planda çalışan mobil uygulama.
 category: personal
 layers: [field, acquisition, integration, decision]

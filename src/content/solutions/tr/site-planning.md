@@ -4,7 +4,6 @@ summary: Robotlu bir depo sahası için taslak haritadan robot sayısı tahminin
 category: robotics
 layers: [decision]
 stack: [csharp, dotnet, winforms, webview2, react, typescript]
-status: in-progress
 order: 5
 flow:
   - { type: ui, label: "Taslak harita editörü (istasyon, raf, duvar, şarj, yol)", layer: decision }
@@ -32,4 +31,4 @@ Saha haritaları yerleşim planından elle çiziliyor. Hangi haritanın, kaç ro
 
 ## Durum
 
-Geliştirme aşamasında.
+Projedeki çalışmam tamamlandı.

@@ -5,7 +5,7 @@ category: integration
 layers: [integration]
 stack: [csharp, dotnet, oracle, postgresql, docker, linux]
 metrics:
-  - { value: "100–200 ms", label: "senkronizasyon döngüsü" }
+  - { value: "100–200 ms", label: "polling aralığı" }
   - { value: "Full + incremental", label: "replikasyon modu" }
   - { value: "Thread-per-entity", label: "paralel işlem hattı" }
 role: Mimari ve geliştirme
@@ -44,4 +44,4 @@ Farklı sistemler aynı iş verisini (fiyat, stok, müşteri, sipariş) kendi ve
 
 ## Sonuç
 
-Sistemler arası veri farkı gece beklemek yerine milisaniyeler mertebesine indi. Hatalı bir kayıt artık tüm aktarımı durdurmuyor.
+Değişiklikler artık gece aktarımını beklemiyor, neredeyse gerçek zamanlı olarak hedefe yansıyor. Hatalı bir kayıt artık tüm aktarımı durdurmuyor.

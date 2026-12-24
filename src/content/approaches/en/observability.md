@@ -2,7 +2,7 @@
 title: Observability
 question: When something goes wrong, where — and how fast — do we find out?
 order: 4
-related: [alarm-management, device-monitoring, mes-modules]
+related: [log-replay, alarm-management, device-monitoring, mes-modules]
 patterns:
   - name: Central alarm management
     desc: Events from every source are kept in one model, with level, category and acknowledgement state.

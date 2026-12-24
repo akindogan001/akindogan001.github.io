@@ -2,7 +2,7 @@
 title: Gözlemlenebilirlik
 question: Bir sorun olduğunda bunu nereden ve ne kadar hızlı anlarız?
 order: 4
-related: [alarm-management, device-monitoring, mes-modules]
+related: [log-replay, alarm-management, device-monitoring, mes-modules]
 patterns:
   - name: Merkezi alarm yönetimi
     desc: Tüm kaynaklardan gelen olaylar tek modelde, seviye, kategori ve onay durumuyla tutulur.

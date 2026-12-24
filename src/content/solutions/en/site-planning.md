@@ -4,7 +4,6 @@ summary: A digital-twin-based planning tool for robotic warehouse sites, from a 
 category: robotics
 layers: [decision]
 stack: [csharp, dotnet, winforms, webview2, react, typescript]
-status: in-progress
 order: 5
 flow:
   - { type: ui, label: "Draft map editor (stations, racks, walls, chargers, paths)", layer: decision }
@@ -32,4 +31,4 @@ Site maps are drawn by hand from the layout plan. Which map, how many robots and
 
 ## Status
 
-In development.
+My work on the project is complete.

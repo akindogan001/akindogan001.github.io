@@ -4,7 +4,6 @@ summary: Generalized traffic management for mobile robot fleets in warehouse aut
 category: robotics
 layers: [field, acquisition, decision]
 stack: [csharp, dotnet, winforms, webview2, react, typescript]
-status: in-progress
 featured: true
 order: 3
 flow:
@@ -38,4 +37,4 @@ Robot types with different jobs (depalletizing, picking) have to move efficientl
 
 ## Status
 
-In development, tested together with the site planning and simulation tool.
+Tested together with the site planning and simulation tool. My work on the project is complete.

@@ -5,7 +5,7 @@ category: integration
 layers: [integration]
 stack: [csharp, dotnet, oracle, postgresql, docker, linux]
 metrics:
-  - { value: "100–200 ms", label: "sync cycle" }
+  - { value: "100–200 ms", label: "polling interval" }
   - { value: "Full + incremental", label: "replication modes" }
   - { value: "Thread-per-entity", label: "parallel pipeline" }
 role: Architecture and development
@@ -44,4 +44,4 @@ Several systems kept the same business data (prices, stock, customers, orders) i
 
 ## Result
 
-The gap between systems dropped from "wait until tonight" to milliseconds. A single bad record no longer stops the whole transfer.
+Changes no longer wait for the nightly transfer; they reach the target in near real time. A single bad record no longer stops the whole transfer.

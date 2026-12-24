@@ -91,7 +91,7 @@
   "home": {
     "eyebrow": "Endüstriyel yazılım mühendisi",
     "title": "Sahadan karara: üretim verinizin yolculuğunu uçtan uca tasarlıyorum.",
-    "lead": "Makinelerden veriyi toplayan, sistemler arasında kayıpsız taşıyan ve karara dönüştüren yazılımlar geliştiriyorum. PLC/SCADA entegrasyonu, MES modülleri, gerçek zamanlı telemetri ve veri senkronizasyonu üzerine 8 yılı aşkın deneyim.",
+    "lead": "Makinelerden veriyi toplayan, sistemler arasında kayıpsız taşıyan ve karara dönüştüren yazılımlar geliştiriyorum. PLC/SCADA entegrasyonu, MES modülleri, gerçek zamanlı telemetri ve veri senkronizasyonu üzerine 8 yılı aşkın deneyim. Ağırlıklı olarak .NET, React/TypeScript, SQL Server ve PostgreSQL ile çalışıyorum.",
     "ctaPrimary": "Çözümleri incele",
     "ctaSecondary": "Projenizi konuşalım",
     "diagramTitle": "Veri yolculuğu",
@@ -144,7 +144,7 @@
       "Saha tarafından başladım: PLC kontrollü makineleri devreye aldım, Structured Text ve Ladder ile kontrol mantığı yazdım, sahada hata ayıkladım.",
       "Zamanla katmanlarda yukarı çıktım: cihaz haberleşme servisleri, MES modülleri, veri senkronizasyon platformları ve dashboard'lar. Bunu yaparken sahada olanı gözden kaçırmadım.",
       "Bugün veriyi makineden karara taşıyan sistemler tasarlıyorum. Önceliğim güvenilirlik, sadelik ve test edilebilirlik.",
-      "AI araçlarını geliştirme sürecimin aktif bir parçası olarak kullanıyorum. Gereksinimi ve mimariyi ben tanımlıyorum, kararları ben veriyorum; kodun büyük kısmını AI üretiyor, ben inceleyip test ediyorum. Bu sayede daha önce çalışmadığım platformlarda da hızlı ve kontrollü şekilde ürün çıkarabiliyorum."
+      "AI araçlarını geliştirme sürecimin aktif bir parçası olarak kullanıyorum. Gereksinimi ve mimariyi ben tanımlıyorum, kararları ben veriyorum; her çıktıyı inceleyip build ve testlerle doğruluyorum. Bu sayede daha önce çalışmadığım platformlarda da hızlı ve kontrollü şekilde ürün çıkarabiliyorum."
     ],
     "missionLabel": "Misyon",
     "mission": "Makine verisini güvenilir, izlenebilir ve karar verdiren bir bilgiye dönüştürmek.",

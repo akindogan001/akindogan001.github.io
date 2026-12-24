@@ -4,7 +4,6 @@ summary: Depo otomasyonunda mobil robot filosunu, kavşak ve yönleri zamana gö
 category: robotics
 layers: [field, acquisition, decision]
 stack: [csharp, dotnet, winforms, webview2, react, typescript]
-status: in-progress
 featured: true
 order: 3
 flow:
@@ -38,4 +37,4 @@ Farklı görevlere (depalletizing, picking) sahip robot tiplerinin aynı sahada,
 
 ## Durum
 
-Geliştirme aşamasında. Saha planlama ve simülasyon aracıyla birlikte test ediliyor.
+Saha planlama ve simülasyon aracıyla birlikte test edildi. Projedeki çalışmam tamamlandı.

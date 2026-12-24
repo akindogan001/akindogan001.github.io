@@ -7,6 +7,9 @@ Statik site (Astro), GitHub Pages'te yayınlanır, TR/EN iki dilli.
 
 - Ana mesaj: **"Sahadan karara: üretim verisinin yolculuğunu uçtan uca tasarlıyorum."**
 - Endüstriyel yazılım mühendisi; OT (PLC/SCADA, saha) ile IT (.NET, veri, entegrasyon) arasında çalışır.
+- AI araçlarını aktif kullanır: gereksinim, mimari ve kararlar kendisinde; kodun büyük kısmı AI ile, inceleme ve
+  testle doğrulanır. Projelere "AI destekli" etiketi konmaz; bu yetkinlik uzmanlık alanları, Yaklaşımlar ve
+  Hakkımda'da anlatılır. Dart ve Kotlin yetenek listesinde gösterilmez (`stack.json` → `skill: false`).
 - Site **deneyim/kronoloji göstermez.** Firma adı, tarih, unvan yok. Odak: ürünler/sistemler,
   teknolojiler, yaklaşımlar, mühendislik kararları. Detaylı CV yalnızca talep üzerine e-postayla verilir.
 
